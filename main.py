@@ -1,7 +1,11 @@
-"""Print the one-line entry, then save it to /output."""
+"""One line, one whole story: print it, then save it to /output."""
 import os
 
-ENTRY = 'She kept his voicemail for eleven years, then finally pressed delete on the morning their daughter asked why Grandpa sounded so young.'
+ENTRY = (
+    "She kept his voicemail for eleven years, then finally pressed "
+    "delete on the morning their daughter asked why Grandpa sounded "
+    "so young."
+)
 
 
 def main():
